@@ -1,0 +1,109 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.navbar
+{   
+    background-color: teal;
+    padding: 20px;
+    position: sticky;
+    top : 0;
+    z-index: 9999999;
+    height: 60px;
+}
+nav{
+display: flex;
+gap : 40px;
+justify-content: space-around;
+
+
+}
+ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    text-align: center;
+    align-items: center;
+}
+ul li a{
+text-decoration: none;
+color : white;
+font-size: 20px;
+
+}
+.logo{
+    color:white;
+    font-size: 20px;
+    font-weight: 800;
+ 
+}
+ul li a:hover{
+   color :white;
+   background-color: #94c0c2;
+   padding :6px;
+   border-radius: 6px;
+
+}
+img{
+    width: 100%;
+    height: 550px;
+    padding: 0 0 30px 0 ;
+  
+}
+.hero h3{
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin :0;
+    text-align: center;
+}
+.category{
+  text-align: center;
+  width: 250px;
+  background-color: white;
+
+}
+
+.category img
+{  
+    width: 200px;
+    padding :10px;
+    height:200px;
+    border-radius: 30px;
+}
+.category:hover{
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+}
+
+.category{
+  text-align: center;
+
+}
+.category h2{
+  padding : 5px 10px;
+  
+ 
+}
+.categories{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-bottom: 60px;
+    
+}
+ 
+
+.footer{
+    background-color: teal;
+    text-align: center;
+    font-size: 14px;
+    padding:20px;
+    margin-top: 10px;
+    color: white;
+    position: static;
+}
